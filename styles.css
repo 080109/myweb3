@@ -1,0 +1,9 @@
+
+/* Minimal tweaks */
+h1, h2, h3, .st-emotion-cache-10trblm, .stMarkdown {
+  letter-spacing: 0.1px;
+}
+/* Make sidebar headers a bit bolder */
+section[data-testid="stSidebar"] h2 {
+  font-weight: 700;
+}
